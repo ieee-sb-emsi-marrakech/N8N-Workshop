@@ -8,8 +8,6 @@ Supports de l'atelier **« Build your first AI workflow with n8n »**, animé pa
 | **Workflow 1** | Démo en direct : note en étoiles + mur en direct | [1-rate-my-interest-live-wall.json](workflows/1-rate-my-interest-live-wall.json) |
 | **Workflow 2** | Exercice : un coach d'étude IA | [2-ai-study-coach-pdf.json](workflows/2-ai-study-coach-pdf.json) |
 
-> Pour la présentation, télécharge `presentation.html` et ouvre-le dans ton navigateur (les diapositives sont en anglais).
-
 ---
 
 ## Atelier · Créer son premier workflow IA
