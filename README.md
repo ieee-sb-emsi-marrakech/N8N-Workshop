@@ -4,7 +4,7 @@ Supports de l'atelier **« Build your first AI workflow with n8n »**, animé pa
 
 | Contenu | Thème | Fichier |
 |---|---|---|
-| **Présentation** | L'automatisation et n8n | [presentation.html](presentation.html) |
+| **Présentation** | L'automatisation et n8n | [Presentation](https://ieee-sb-emsi-marrakech.github.io/N8N-Workshop/presentation/presentation.html) |
 | **Workflow 1** | Démo en direct : note en étoiles + mur en direct | [1-rate-my-interest-live-wall.json](workflows/1-rate-my-interest-live-wall.json) |
 | **Workflow 2** | Exercice : un coach d'étude IA | [2-ai-study-coach-pdf.json](workflows/2-ai-study-coach-pdf.json) |
 
